@@ -1,5 +1,6 @@
 import { NextRequest } from 'next/server'
-import { runRecapPipeline, makeSlug, getRecapPath } from '@/lib/recap-pipeline'
+import { runRecapPipeline, makeSlug } from '@/lib/recap-pipeline'
+import { hasRecap } from '@/lib/recap-storage'
 
 export const maxDuration = 300
 
@@ -18,7 +19,7 @@ export async function GET(request: NextRequest) {
   }
 
   const slug = makeSlug(gameName, tagLine)
-  const existing = getRecapPath(slug)
+  const existing = await hasRecap(slug)
 
   const stream = new ReadableStream({
     async start(controller) {

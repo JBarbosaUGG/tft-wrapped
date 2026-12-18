@@ -1,5 +1,7 @@
 import path from 'path'
 import fs from 'fs'
+import { hasRecap, saveRecap } from './recap-storage'
+import type { RecapData } from './types'
 
 // ── Queue IDs ──────────────────────────────────────────────────────────────
 const Q_RANKED = 1100
@@ -88,14 +90,6 @@ export type ProgressCallback = (msg: string, pct: number) => void
 
 function dataBase(): string {
   return process.env.VERCEL ? '/tmp' : path.join(process.cwd(), 'data')
-}
-
-export function getRecapPath(slug: string): string | null {
-  const repoPath = path.join(process.cwd(), 'data', 'recaps', `${slug}.json`)
-  if (fs.existsSync(repoPath)) return repoPath
-  const tmpPath = path.join('/tmp', 'recaps', `${slug}.json`)
-  if (fs.existsSync(tmpPath)) return tmpPath
-  return null
 }
 
 export function makeSlug(gameName: string, tagLine: string): string {
@@ -468,14 +462,12 @@ export async function runRecapPipeline(
   const host = REGION_HOSTS[region] ?? REGION_HOSTS['americas']
   const slug = makeSlug(gameName, tagLine)
 
-  const existingPath = getRecapPath(slug)
-  if (existingPath) {
+  if (await hasRecap(slug)) {
     onProgress('Recap already exists — loading…', 100)
     return { slug, alreadyExisted: true }
   }
 
-  const rawBase    = path.join(dataBase(), 'raw')
-  const recapsBase = path.join(dataBase(), 'recaps')
+  const rawBase = path.join(dataBase(), 'raw')
 
   // 1. PUUID lookup (account API works from any regional host)
   onProgress('Looking up player…', 2)
@@ -567,14 +559,12 @@ export async function runRecapPipeline(
 
   // 5. Write recap (narrative is derived client-side from stats via preset archetypes)
   onProgress('Saving your Wrapped…', 96)
-  fs.mkdirSync(recapsBase, { recursive: true })
-  const recap = {
+  const recap: RecapData = {
     player: { gameName: foundGameName, tagLine: foundTagLine, puuid },
     computedAt: new Date().toISOString(),
     stats: { ...stats, perSet },
   }
-  const outPath = path.join(recapsBase, `${slug}.json`)
-  fs.writeFileSync(outPath, JSON.stringify(recap, null, 2), 'utf-8')
+  await saveRecap(slug, recap)
 
   onProgress('Done!', 100)
   return { slug, alreadyExisted: false }
