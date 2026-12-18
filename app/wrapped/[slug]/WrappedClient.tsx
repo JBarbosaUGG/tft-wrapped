@@ -448,12 +448,12 @@ function StatBox({ value, label, accent = false, large = false, color }: {
       }}
     >
       <span
-        className={`font-barlow font-black leading-none ${large ? 'text-5xl md:text-6xl' : 'text-4xl md:text-5xl'}`}
+        className={`font-barlow font-black leading-none ${large ? 'text-5xl md:text-6xl xl:text-7xl' : 'text-4xl md:text-5xl xl:text-6xl'}`}
         style={{ color: color ?? (accent ? '#F4C874' : 'white') }}
       >
         {value}
       </span>
-      <span className="text-[10px] md:text-xs font-semibold tracking-[0.2em] uppercase text-lavender opacity-70">{label}</span>
+      <span className="text-[10px] md:text-xs xl:text-sm font-semibold tracking-[0.2em] uppercase text-lavender opacity-70">{label}</span>
     </div>
   )
 }
@@ -489,7 +489,7 @@ function UnitPortrait({ name, characterId, px = 44 }: { name: string; characterI
 function ChapterBadge({ label, color }: { label: string; color: string }) {
   return (
     <div
-      className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[9px] font-bold tracking-[0.3em] uppercase"
+      className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[9px] xl:text-[13px] font-bold tracking-[0.3em] uppercase"
       style={{ background: `${color}18`, border: `1px solid ${color}40`, color }}
     >
       {label}
@@ -511,7 +511,7 @@ function IntroCard({ recap }: { recap: RecapData }) {
       <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg,transparent,#575792,transparent)' }} />
 
       <div className="relative text-center space-y-5 md:space-y-7 w-full max-w-sm md:max-w-2xl animate-fade-up">
-        <p className="text-[11px] md:text-[16px] font-bold tracking-[0.4em] uppercase text-lavender opacity-60">TFT Wrapped · 2026</p>
+        <p className="text-[11px] md:text-[16px] xl:text-[22px] font-bold tracking-[0.4em] uppercase text-lavender opacity-60">TFT Wrapped · 2026</p>
 
         <h1
           className="font-barlow font-black uppercase leading-none tracking-tight w-full"
@@ -591,8 +591,8 @@ function YearInNumbersCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative text-center space-y-5 w-full max-w-sm md:max-w-lg">
-        <p className="text-[11px] md:text-[15px] font-bold tracking-[0.4em] uppercase text-lavender/60 animate-fade-up">2026 By The Numbers</p>
+      <div className="relative text-center space-y-5 w-full max-w-sm md:max-w-lg xl:max-w-2xl">
+        <p className="text-[11px] md:text-[15px] xl:text-[20px] font-bold tracking-[0.4em] uppercase text-lavender/60 animate-fade-up">2026 By The Numbers</p>
 
         <div className="animate-pop-in" style={{ animationDelay: '50ms' }}>
           <div
@@ -650,9 +650,9 @@ function FactLine({ icon, value, label, sub }: { icon: string; value: string; la
     <div className="flex items-start gap-3 md:gap-4">
       <span className="text-base md:text-xl w-5 md:w-7 flex-shrink-0 mt-0.5 leading-none">{icon}</span>
       <div className="min-w-0 flex-1">
-        <span className="font-barlow font-black text-white text-sm md:text-lg">{value}</span>
-        <span className="text-lavender/55 text-sm md:text-lg"> {label}</span>
-        {sub && <p className="text-lavender/35 text-xs md:text-sm mt-0.5 md:mt-1">{sub}</p>}
+        <span className="font-barlow font-black text-white text-sm md:text-lg xl:text-xl">{value}</span>
+        <span className="text-lavender/55 text-sm md:text-lg xl:text-xl"> {label}</span>
+        {sub && <p className="text-lavender/35 text-xs md:text-sm xl:text-base mt-0.5 md:mt-1">{sub}</p>}
       </div>
     </div>
   )
@@ -675,8 +675,8 @@ function DeepCutsCard({ recap }: { recap: RecapData }) {
     <Card className="bg-navy-900">
       <div className="relative w-full max-w-sm md:max-w-2xl space-y-4 md:space-y-6 animate-fade-up">
         <div className="text-center">
-          <p className="text-[9px] md:text-[14px] font-bold tracking-[0.4em] uppercase text-lavender/40">The Details</p>
-          <h2 className="font-barlow font-black text-3xl md:text-6xl text-white mt-1">Deep Cuts</h2>
+          <p className="text-[9px] md:text-[14px] xl:text-[18px] font-bold tracking-[0.4em] uppercase text-lavender/40">The Details</p>
+          <h2 className="font-barlow font-black text-3xl md:text-6xl xl:text-7xl text-white mt-1">Deep Cuts</h2>
         </div>
 
         <div
@@ -773,7 +773,7 @@ function SetChapterIntroCard({ setNum, data, chapterNum, busiestDay }: {
     <Card className="bg-navy-900" bgImage={setBg(setNum)}>
       <div className="absolute top-0 left-0 right-0 h-0.5" style={{ background: `linear-gradient(90deg,transparent,${c.accent},transparent)` }} />
 
-      <div className="relative text-center space-y-5 w-full max-w-sm md:max-w-lg animate-fade-up">
+      <div className="relative text-center space-y-5 w-full max-w-sm md:max-w-lg xl:max-w-2xl animate-fade-up">
         <ChapterBadge label={`Chapter ${chapterNum}`} color={c.accent} />
 
         <div className="space-y-1">
@@ -791,7 +791,7 @@ function SetChapterIntroCard({ setNum, data, chapterNum, busiestDay }: {
         {/* Fun narrative lines */}
         <div className="space-y-1.5 animate-fade-up" style={{ animationDelay: '100ms' }}>
           {narrativeLines.map((line, i) => (
-            <p key={i} className="text-lavender/60 text-sm md:text-base leading-snug">{line}</p>
+            <p key={i} className="text-lavender/60 text-sm md:text-base xl:text-lg leading-snug">{line}</p>
           ))}
         </div>
 
@@ -824,7 +824,7 @@ function SetRankedStatsCard({ setNum, data }: { setNum: string; data: SetData })
 
   return (
     <Card className="bg-navy-900" bgImage={setBg(setNum)}>
-      <div className="relative w-full max-w-sm md:max-w-lg space-y-6">
+      <div className="relative w-full max-w-sm md:max-w-lg xl:max-w-2xl space-y-6">
         <div className="text-center animate-fade-up">
           <ChapterBadge label={`${setName(setNum)} · Ranked`} color={c.accent} />
           <p className="text-lavender/40 text-sm mt-2">{data.rankedGames} ranked games</p>
@@ -878,7 +878,7 @@ function SetRankedStatsCard({ setNum, data }: { setNum: string; data: SetData })
             className="rounded-[4px] px-4 py-3 animate-fade-up"
             style={{ animationDelay: '240ms', background: 'linear-gradient(227deg,#2d2a0d -134%,#1a1800 100%)', boxShadow: `0 1px 0 0 ${c.topBorder} inset` }}
           >
-            <p className="text-lavender/70 text-sm md:text-base leading-relaxed">{arcLine}</p>
+            <p className="text-lavender/70 text-sm md:text-base xl:text-lg leading-relaxed">{arcLine}</p>
           </div>
         )}
       </div>
@@ -892,7 +892,7 @@ function SetUnitsCard({ setNum, data }: { setNum: string; data: SetData }) {
 
   return (
     <Card className="bg-navy-900" bgImage={setBg(setNum)}>
-      <div className="relative w-full max-w-sm md:max-w-lg space-y-4">
+      <div className="relative w-full max-w-sm md:max-w-lg xl:max-w-2xl space-y-4">
         <div className="text-center animate-fade-up">
           <ChapterBadge label={`${setName(setNum)} · Units`} color={c.accent} />
         </div>
@@ -911,7 +911,7 @@ function SetUnitsCard({ setNum, data }: { setNum: string; data: SetData }) {
                 style={tintPanel(c.accent)}
               >
                 <div className="flex items-center gap-2 min-w-0">
-                  <span className="font-barlow font-bold text-sm md:text-base text-white truncate">{u.name}</span>
+                  <span className="font-barlow font-bold text-sm md:text-base xl:text-lg text-white truncate">{u.name}</span>
                   {u.threeStarGames > 0 && (
                     <span className="text-gold-400 text-xs flex-shrink-0">★★★ ×{u.threeStarGames}</span>
                   )}
@@ -944,7 +944,7 @@ function SetCompsCard({ setNum, data }: { setNum: string; data: SetData }) {
 
   return (
     <Card className="bg-navy-900" bgImage={setBg(setNum)}>
-      <div className="relative w-full max-w-sm md:max-w-lg space-y-5">
+      <div className="relative w-full max-w-sm md:max-w-lg xl:max-w-2xl space-y-5">
         <div className="text-center animate-fade-up">
           <ChapterBadge label={`${setName(setNum)} · Comps`} color={c.accent} />
         </div>
@@ -966,7 +966,7 @@ function SetCompsCard({ setNum, data }: { setNum: string; data: SetData }) {
                 {isTop && <p className="text-[9px] font-bold tracking-widest uppercase mb-2" style={{ color: c.accent }}>Go-To</p>}
                 <div className="flex flex-wrap gap-2 mb-2">
                   {comp.traits.map(t => (
-                    <span key={t} className="font-barlow font-bold text-sm" style={{ color: isTop ? c.accent : '#F4C874' }}>{t}</span>
+                    <span key={t} className="font-barlow font-bold text-sm xl:text-base" style={{ color: isTop ? c.accent : '#F4C874' }}>{t}</span>
                   ))}
                 </div>
                 <div className="flex justify-between items-center">
@@ -1006,17 +1006,17 @@ function CasualInterludeCard({ casuals }: { casuals: Array<{ setNum: string; dat
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative text-center space-y-6 w-full max-w-sm md:max-w-lg animate-fade-up">
+      <div className="relative text-center space-y-6 w-full max-w-sm md:max-w-lg xl:max-w-2xl animate-fade-up">
         <div className="space-y-1">
-          <p className="text-[9px] md:text-[13px] font-bold tracking-[0.4em] uppercase text-lavender/40">In Between</p>
-          <h2 className="font-barlow font-black text-3xl md:text-5xl text-white/70">The Casual Phase</h2>
+          <p className="text-[9px] md:text-[13px] xl:text-[17px] font-bold tracking-[0.4em] uppercase text-lavender/40">In Between</p>
+          <h2 className="font-barlow font-black text-3xl md:text-5xl xl:text-6xl text-white/70">The Casual Phase</h2>
         </div>
 
         <div
           className="rounded-[4px] p-5 space-y-4"
           style={tintPanel(tint)}
         >
-          <p className="text-lavender/60 text-sm md:text-base leading-relaxed">
+          <p className="text-lavender/60 text-sm md:text-base xl:text-lg leading-relaxed">
             Not every set needs to be a grind. Sometimes you just play for fun.
           </p>
 
@@ -1078,36 +1078,36 @@ function PlaystyleCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative text-center space-y-6 max-w-sm md:max-w-lg w-full">
+      <div className="relative text-center space-y-6 max-w-sm md:max-w-lg xl:max-w-2xl w-full">
         <div className="animate-fade-up">
-          <p className="text-[9px] md:text-[13px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · Playstyle</p>
+          <p className="text-[9px] md:text-[13px] xl:text-[17px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · Playstyle</p>
         </div>
 
         <div className="animate-pop-in" style={{ animationDelay: '80ms' }}>
           <h2
-            className="font-barlow font-black uppercase text-4xl leading-tight"
+            className="font-barlow font-black uppercase text-4xl xl:text-5xl leading-tight"
             style={{ background: 'linear-gradient(180deg,#F4C874 25%,#D3A752 84%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}
           >
             {personality.title}
           </h2>
         </div>
 
-        <p className="text-lavender/70 text-sm md:text-base leading-relaxed animate-fade-up" style={{ animationDelay: '160ms' }}>
+        <p className="text-lavender/70 text-sm md:text-base xl:text-lg leading-relaxed animate-fade-up" style={{ animationDelay: '160ms' }}>
           {personality.description}
         </p>
 
         {/* Preferred playstyle callout */}
         <div className="animate-fade-up" style={{ animationDelay: '200ms' }}>
-          <p className="text-[9px] md:text-[12px] font-bold tracking-[0.4em] uppercase text-lavender/50 mb-2">Preferred Playstyle</p>
+          <p className="text-[9px] md:text-[12px] xl:text-[16px] font-bold tracking-[0.4em] uppercase text-lavender/50 mb-2">Preferred Playstyle</p>
           <div
             className="inline-flex items-center gap-3 rounded-full px-5 py-2 md:px-6 md:py-3"
             style={{ background: `${tint}22`, border: `1.5px solid ${tint}99`, boxShadow: `0 0 24px ${tint}33 inset` }}
           >
-            <span className="font-barlow font-black text-2xl md:text-4xl uppercase tracking-wide" style={{ color: preferred.color }}>
+            <span className="font-barlow font-black text-2xl md:text-4xl xl:text-5xl uppercase tracking-wide" style={{ color: preferred.color }}>
               {preferred.label}
             </span>
           </div>
-          <p className="text-lavender/50 text-xs md:text-sm mt-2">{preferred.blurb}</p>
+          <p className="text-lavender/50 text-xs md:text-sm xl:text-base mt-2">{preferred.blurb}</p>
         </div>
 
         <div className="grid grid-cols-2 gap-3 animate-fade-up" style={{ animationDelay: '240ms' }}>
@@ -1121,7 +1121,7 @@ function PlaystyleCard({ recap }: { recap: RecapData }) {
           className="rounded-[4px] px-4 py-3 animate-fade-up"
           style={{ animationDelay: '320ms', ...tintPanel(tint) }}
         >
-          <p className="text-lavender/60 text-sm md:text-base leading-relaxed">
+          <p className="text-lavender/60 text-sm md:text-base xl:text-lg leading-relaxed">
             {p.fast9Rate >= 0.35
               ? `Level 9 in ${pct(p.fast9Rate)} of games. That's not a habit — that's a philosophy.`
               : p.fast8Rate >= 0.8
@@ -1161,9 +1161,9 @@ function HighlightsCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative w-full max-w-sm md:max-w-lg space-y-5">
+      <div className="relative w-full max-w-sm md:max-w-lg xl:max-w-2xl space-y-5">
         <div className="text-center animate-fade-up">
-          <p className="text-[9px] md:text-[13px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · Best Moments</p>
+          <p className="text-[9px] md:text-[13px] xl:text-[17px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · Best Moments</p>
           <p className="text-lavender/60 text-sm mt-1">The plays that defined your 2026.</p>
         </div>
 
@@ -1236,10 +1236,10 @@ function PlacementCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative w-full max-w-sm md:max-w-lg space-y-6">
+      <div className="relative w-full max-w-sm md:max-w-lg xl:max-w-2xl space-y-6">
         <div className="text-center animate-fade-up">
-          <p className="text-[9px] md:text-[13px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · Overall Record</p>
-          <p className="text-lavender/50 text-xs mt-1">{r.games} ranked games across the full year</p>
+          <p className="text-[9px] md:text-[13px] xl:text-[17px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · Overall Record</p>
+          <p className="text-lavender/50 text-xs xl:text-sm mt-1">{r.games} ranked games across the full year</p>
         </div>
 
         <div className="grid grid-cols-3 gap-3 animate-fade-up" style={{ animationDelay: '80ms' }}>
@@ -1267,7 +1267,7 @@ function PlacementCard({ recap }: { recap: RecapData }) {
         <div className="grid grid-cols-4 gap-2 animate-fade-up" style={{ animationDelay: '260ms' }}>
           {[1,2,3,4].map(p => (
             <div key={p} className="text-center">
-              <div className="font-barlow font-black text-2xl md:text-4xl" style={{ color: p === 1 ? '#F4C874' : p === 2 ? '#c084fc' : p === 3 ? '#60a5fa' : '#4ade80' }}>{dist[p] ?? 0}</div>
+              <div className="font-barlow font-black text-2xl md:text-4xl xl:text-5xl" style={{ color: p === 1 ? '#F4C874' : p === 2 ? '#c084fc' : p === 3 ? '#60a5fa' : '#4ade80' }}>{dist[p] ?? 0}</div>
               <div className="text-[9px] text-lavender/40 uppercase tracking-wide">{p === 1 ? '1st' : p === 2 ? '2nd' : p === 3 ? '3rd' : '4th'}</div>
             </div>
           ))}
@@ -1289,9 +1289,9 @@ function MonthlyCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative w-full max-w-sm md:max-w-lg space-y-6">
+      <div className="relative w-full max-w-sm md:max-w-lg xl:max-w-2xl space-y-6">
         <div className="text-center animate-fade-up">
-          <p className="text-[9px] md:text-[13px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · The Journey</p>
+          <p className="text-[9px] md:text-[13px] xl:text-[17px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · The Journey</p>
         </div>
 
         <div className="animate-fade-up" style={{ animationDelay: '80ms', height: 100 }}>
@@ -1315,15 +1315,15 @@ function MonthlyCard({ recap }: { recap: RecapData }) {
           {bestMonth && (
             <div className="rounded-[4px] p-4 text-center" style={{ background: 'linear-gradient(227deg,#1a3028 -134%,#0d1f1a 100%)', boxShadow: '0 1px 0 0 #2d7a5a inset' }}>
               <p className="text-green-400 text-[9px] font-bold tracking-widest uppercase mb-1">Best Avg</p>
-              <div className="font-barlow font-black text-2xl md:text-4xl text-green-400">{monthLabel(bestMonth.month)}</div>
-              <p className="text-lavender/50 text-xs mt-1">{bestMonth.avgPlacement.toFixed(1)} avg · {bestMonth.games}g</p>
+              <div className="font-barlow font-black text-2xl md:text-4xl xl:text-5xl text-green-400">{monthLabel(bestMonth.month)}</div>
+              <p className="text-lavender/50 text-xs xl:text-sm mt-1">{bestMonth.avgPlacement.toFixed(1)} avg · {bestMonth.games}g</p>
             </div>
           )}
           {busiestMonth && (
             <div className="rounded-[4px] p-4 text-center" style={{ background: 'linear-gradient(227deg,#2d2a0d -134%,#1a1800 100%)', boxShadow: '0 1px 0 0 #D3A752 inset' }}>
               <p className="text-gold-400 text-[9px] font-bold tracking-widest uppercase mb-1">Most Active</p>
-              <div className="font-barlow font-black text-2xl md:text-4xl text-gold-400">{monthLabel(busiestMonth.month)}</div>
-              <p className="text-lavender/50 text-xs mt-1">{busiestMonth.games} games played</p>
+              <div className="font-barlow font-black text-2xl md:text-4xl xl:text-5xl text-gold-400">{monthLabel(busiestMonth.month)}</div>
+              <p className="text-lavender/50 text-xs xl:text-sm mt-1">{busiestMonth.games} games played</p>
             </div>
           )}
         </div>
@@ -1331,7 +1331,7 @@ function MonthlyCard({ recap }: { recap: RecapData }) {
         {worstMonth && bestMonth && worstMonth.month !== bestMonth.month && (
           <div className="rounded-[4px] px-4 py-3 animate-fade-up" style={{ animationDelay: '240ms', background: 'linear-gradient(227deg,#2d1515 -134%,#1a0d0d 100%)', boxShadow: '0 1px 0 0 #7a2d2d inset' }}>
             <p className="text-red-400/80 text-[9px] font-bold tracking-widest uppercase mb-1">Rough Patch</p>
-            <p className="text-lavender/60 text-sm">
+            <p className="text-lavender/60 text-sm xl:text-base">
               <span className="text-red-400 font-barlow font-bold">{monthLabel(worstMonth.month)}</span>
               {' '}— {worstMonth.games} games at {worstMonth.avgPlacement.toFixed(1)} avg.
               {quietMonth && quietMonth.month === worstMonth.month ? ' You barely showed up.' : ' The meta was not on your side.'}
@@ -1356,20 +1356,20 @@ function RoastCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative text-center space-y-6 max-w-xs md:max-w-lg">
+      <div className="relative text-center space-y-6 max-w-xs md:max-w-lg xl:max-w-2xl">
         <div className="animate-fade-up">
-          <p className="text-[9px] md:text-[13px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · But Also</p>
+          <p className="text-[9px] md:text-[13px] xl:text-[17px] font-bold tracking-[0.4em] uppercase text-lavender/40">Epilogue · But Also</p>
         </div>
-        <div className="text-6xl animate-pop-in" style={{ animationDelay: '100ms' }}>🔥</div>
+        <div className="text-6xl xl:text-8xl animate-pop-in" style={{ animationDelay: '100ms' }}>🔥</div>
         <div
-          className="rounded-[4px] p-5 animate-fade-up"
+          className="rounded-[4px] p-5 xl:p-8 animate-fade-up"
           style={{ animationDelay: '200ms', background: 'linear-gradient(227deg,#2d1a0d -134%,#1a0f00 100%)', boxShadow: '0 1px 0 0 #7a4a2d inset' }}
         >
-          <p className="text-white text-lg font-barlow font-bold leading-snug">
+          <p className="text-white text-lg xl:text-2xl font-barlow font-bold leading-snug">
             &ldquo;{roastText}&rdquo;
           </p>
         </div>
-        <p className="text-lavender/30 text-xs animate-fade-up" style={{ animationDelay: '350ms' }}>
+        <p className="text-lavender/30 text-xs xl:text-sm animate-fade-up" style={{ animationDelay: '350ms' }}>
           — TFT Wrapped, to {player.gameName}
         </p>
       </div>
@@ -1384,17 +1384,17 @@ function ShareCard({ recap }: { recap: RecapData }) {
 
   return (
     <Card className="bg-navy-900">
-      <div className="relative text-center space-y-5 max-w-sm animate-fade-up w-full">
-        <p className="text-[10px] md:text-[14px] font-bold tracking-[0.4em] uppercase text-lavender/50">2026 TFT Wrapped</p>
+      <div className="relative text-center space-y-5 max-w-sm xl:max-w-xl animate-fade-up w-full">
+        <p className="text-[10px] md:text-[14px] xl:text-[19px] font-bold tracking-[0.4em] uppercase text-lavender/50">2026 TFT Wrapped</p>
 
         <h2
           className="font-barlow font-black uppercase leading-none w-full"
-          style={{ fontSize: nameFontSize(player.gameName), background: 'linear-gradient(180deg,#F4C874 25%,#D3A752 84%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', whiteSpace: 'nowrap' }}
+          style={{ fontSize: nameFontSize(player.gameName, true), background: 'linear-gradient(180deg,#F4C874 25%,#D3A752 84%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', whiteSpace: 'nowrap' }}
         >
           {player.gameName}
         </h2>
 
-        <p className="font-barlow font-bold text-xl text-white/70">{personality.title}</p>
+        <p className="font-barlow font-bold text-xl xl:text-2xl text-white/70">{personality.title}</p>
 
         <div className="grid grid-cols-3 gap-3">
           <StatBox value={String(stats.total)} label="Games" />
