@@ -126,6 +126,15 @@ function round2(n: number): number {
   return Math.round(n * 100) / 100
 }
 
+// Riot's TFT rarity encoding has gaps: 0/1/2 map to 1/2/3-cost directly, but 4-costs
+// are rarity 4 (not 3) and 5-costs are rarity 6 (not 4 or 5). The old `rarity + 1`
+// formula silently mislabeled 4-costs as 5 and 5-costs as 7.
+function rarityToCost(rarity: number): number {
+  if (rarity <= 2) return rarity + 1
+  if (rarity <= 4) return 4
+  return 5
+}
+
 function dateKey(ms: number, format: 'month' | 'day'): string {
   const d = new Date(ms)
   const y = d.getUTCFullYear()
@@ -295,7 +304,10 @@ function computeStats(games: PlayerGame[]) {
   }
   const favouriteLittleLegend = [...legendMap.entries()].sort((a, b) => b[1].games - a[1].games)[0] ?? null
 
-  const rerollGames = ranked.filter(g => g.units.some(u => u.tier === 3 && u.rarity <= 1)).length
+  // Rarity encoding: 0 = 1-cost, 1 = 2-cost, 2 = 3-cost. Any ★★★ of a 1/2/3-cost
+  // unit signals a reroll game (level-6/7 slow-roll). Higher-rarity 3-stars (4/5-cost)
+  // are hyper-rare and belong to standard play, not reroll identity.
+  const rerollGames = ranked.filter(g => g.units.some(u => u.tier === 3 && u.rarity <= 2)).length
   const fast8Games  = ranked.filter(g => g.level >= 8).length
   const fast9Games  = ranked.filter(g => g.level >= 9).length
 
@@ -311,7 +323,8 @@ function computeStats(games: PlayerGame[]) {
     .filter(x => x.count > 0).sort((a, b) => b.count - a.count)[0] ?? null
 
   const highCostThreeStars = ranked.flatMap(g =>
-    g.units.filter(u => u.tier === 3 && u.rarity >= 3).map(u => ({ unit: cleanId(u.character_id), cost: u.rarity + 1, matchId: g.matchId }))
+    // rarity 3/4 = 4-cost, 5/6 = 5-cost; higher rarities (7+) are PvE summons/encounters.
+    g.units.filter(u => u.tier === 3 && u.rarity >= 3 && u.rarity <= 6).map(u => ({ unit: cleanId(u.character_id), cost: rarityToCost(u.rarity), matchId: g.matchId }))
   )
 
   const monthMap = new Map<string, { games: number; placements: number[] }>()

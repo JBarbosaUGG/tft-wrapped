@@ -236,7 +236,7 @@ function derivePersonality(stats: RecapData['stats']): { title: string; descript
   }
 
   // 4. Fast-9 rusher — most distinctive style signal
-  if (p.fast9Rate >= 0.35) {
+  if (p.fast9Rate >= 0.45) {
     return {
       title: 'The Fast-9 Rusher',
       description: `Level 9 in ${pct(p.fast9Rate)} of games. You're not satisfied with 5-costs — you want them all. ${pct(p.fast8Rate)} of games reach level 8+, and then you just keep going.`,
@@ -1060,7 +1060,10 @@ function CasualInterludeCard({ casuals }: { casuals: Array<{ setNum: string; dat
 
 function preferredPlaystyle(p: { avgLevel: number; avgGoldLeft: number; rerollRate: number; fast8Rate: number; fast9Rate: number }) {
   // Pick the most distinctive signal. Order from strongest signal to weakest.
-  if (p.fast9Rate >= 0.3) return { label: 'Fast 9',      color: '#F4C874', blurb: 'Economy first, hit 9, scale 5-costs.' }
+  // 0.45 threshold: hitting level 9 in nearly half your games requires intent,
+  // not just surviving long — no gap check needed since natural game-end variance
+  // means fast8Rate will always exceed fast9Rate by 25-40 pp.
+  if (p.fast9Rate >= 0.45) return { label: 'Fast 9',      color: '#F4C874', blurb: 'Economy first, hit 9, scale 5-costs.' }
   if (p.fast8Rate >= 0.75 && p.rerollRate < 0.25)
                            return { label: 'Fast 8',      color: '#60a5fa', blurb: 'Hit 8 on 4-2, slam 4-costs, roll down.' }
   if (p.rerollRate >= 0.4) return { label: 'Reroll',      color: '#DC3CB4', blurb: 'Hit the three-stars, ride the carry.' }
@@ -1122,7 +1125,7 @@ function PlaystyleCard({ recap }: { recap: RecapData }) {
           style={{ animationDelay: '320ms', ...tintPanel(tint) }}
         >
           <p className="text-lavender/60 text-sm md:text-base xl:text-lg leading-relaxed">
-            {p.fast9Rate >= 0.35
+            {p.fast9Rate >= 0.45
               ? `Level 9 in ${pct(p.fast9Rate)} of games. That's not a habit — that's a philosophy.`
               : p.fast8Rate >= 0.8
               ? `Reaching level 8+ in ${pct(p.fast8Rate)} of games is rare. Most players hover around 60%. You live there.`

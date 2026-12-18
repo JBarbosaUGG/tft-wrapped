@@ -4,7 +4,7 @@
     "tagLine": "alice",
     "puuid": "56yRHGO4-hOneSzL_fAwKsg6EM5Hnb2jzaS5ZxCNra9Qzm3SbSnot8jZQAtmaQ-6xOd6dfZAlfnJHw"
   },
-  "computedAt": "2026-12-18T20:36:05.073Z",
+  "computedAt": "2026-12-18T22:23:33.156Z",
   "stats": {
     "total": 928,
     "byQueue": {
@@ -237,7 +237,7 @@
     "playstyle": {
       "avgLevel": 8.33,
       "avgGoldLeft": 8.53,
-      "rerollRate": 0.18,
+      "rerollRate": 0.32,
       "fast8Rate": 0.82,
       "fast9Rate": 0.47
     },
@@ -262,32 +262,27 @@
       "highCostThreeStars": [
         {
           "unit": "Kalista",
-          "cost": 5,
+          "cost": 4,
           "matchId": "NA1_5522969944"
         },
         {
           "unit": "Riven",
-          "cost": 5,
+          "cost": 4,
           "matchId": "NA1_5545048931"
         },
         {
           "unit": "TahmKench",
-          "cost": 5,
+          "cost": 4,
           "matchId": "NA1_5545167040"
         },
         {
           "unit": "Xayah",
-          "cost": 5,
+          "cost": 4,
           "matchId": "NA1_5598607874"
         },
         {
-          "unit": "Summon",
-          "cost": 10,
-          "matchId": "NA1_5606107162"
-        },
-        {
           "unit": "Corki",
-          "cost": 5,
+          "cost": 4,
           "matchId": "NA1_5608753614"
         },
         {

@@ -13,6 +13,11 @@ out/
 data/raw/**
 !data/raw/.gitkeep
 
+# Recaps — only the pre-generated demo ships; locally-generated ones stay untracked
+data/recaps/**
+!data/recaps/.gitkeep
+!data/recaps/hellokwalla-alice.json
+
 # OS
 .DS_Store
 Thumbs.db

@@ -14,7 +14,7 @@ const Q_DOUBLE = 1160;
 interface Unit {
   character_id: string;
   itemNames: string[];
-  rarity: number; // 0=1-cost … 4=5-cost
+  rarity: number; // 0=1-cost, 1=2-cost, 2=3-cost, 4=4-cost, 6=5-cost (non-contiguous)
   tier: number;   // star level 1/2/3
 }
 
@@ -223,8 +223,9 @@ function computeStats(games: PlayerGame[]) {
   )[0] ?? null;
 
   // ── Playstyle ──
+  // rarity 0/1/2 = 1/2/3-cost; any ★★★ of a 1/2/3-cost unit = reroll game.
   const rerollGames = ranked.filter((g) =>
-    g.units.some((u) => u.tier === 3 && u.rarity <= 1)
+    g.units.some((u) => u.tier === 3 && u.rarity <= 2)
   ).length;
   const fast8Games = ranked.filter((g) => g.level >= 8).length;
   const fast9Games = ranked.filter((g) => g.level >= 9).length;
@@ -255,12 +256,17 @@ function computeStats(games: PlayerGame[]) {
     .filter((x) => x.count > 0)
     .sort((a, b) => b.count - a.count)[0] ?? null;
 
+  const rarityToCost = (rarity: number): number => {
+    if (rarity <= 2) return rarity + 1;
+    if (rarity <= 4) return 4;
+    return 5;
+  };
   const highCostThreeStars = ranked.flatMap((g) =>
     g.units
-      .filter((u) => u.tier === 3 && u.rarity >= 3)
+      .filter((u) => u.tier === 3 && u.rarity >= 3 && u.rarity <= 6)
       .map((u) => ({
         unit: cleanId(u.character_id),
-        cost: u.rarity + 1,
+        cost: rarityToCost(u.rarity),
         matchId: g.matchId,
       }))
   );
