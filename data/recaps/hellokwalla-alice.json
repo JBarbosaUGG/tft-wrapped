@@ -1,0 +1,919 @@
+{
+  "player": {
+    "gameName": "hellokwalla",
+    "tagLine": "alice",
+    "puuid": "56yRHGO4-hOneSzL_fAwKsg6EM5Hnb2jzaS5ZxCNra9Qzm3SbSnot8jZQAtmaQ-6xOd6dfZAlfnJHw"
+  },
+  "computedAt": "2026-12-18T20:36:05.073Z",
+  "stats": {
+    "total": 928,
+    "byQueue": {
+      "ranked": 668,
+      "normal": 180,
+      "hyperRoll": 0,
+      "doubleUp": 57,
+      "other": 23
+    },
+    "sets": {
+      "16": 138,
+      "17": 230,
+      "18": 414,
+      "19": 146
+    },
+    "ranked": {
+      "games": 668,
+      "avgPlacement": 4.31,
+      "top4Rate": 0.55,
+      "winRate": 0.14,
+      "placementDist": {
+        "1": 94,
+        "2": 94,
+        "3": 88,
+        "4": 89,
+        "5": 66,
+        "6": 89,
+        "7": 72,
+        "8": 76
+      }
+    },
+    "topUnits": [
+      {
+        "name": "Sentinel",
+        "characterId": "DA_Sentinel18",
+        "games": 153,
+        "threeStarGames": 0
+      },
+      {
+        "name": "Amumu",
+        "characterId": "DA_Amumu18",
+        "games": 144,
+        "threeStarGames": 6
+      },
+      {
+        "name": "Taric",
+        "characterId": "TFT16_Taric",
+        "games": 129,
+        "threeStarGames": 0
+      },
+      {
+        "name": "Diana",
+        "characterId": "TFT16_Diana",
+        "games": 110,
+        "threeStarGames": 4
+      },
+      {
+        "name": "Fiddlesticks",
+        "characterId": "TFT16_Fiddlesticks",
+        "games": 108,
+        "threeStarGames": 13
+      },
+      {
+        "name": "Leona",
+        "characterId": "TFT16_Leona",
+        "games": 105,
+        "threeStarGames": 34
+      },
+      {
+        "name": "Vi",
+        "characterId": "TFT16_Vi",
+        "games": 100,
+        "threeStarGames": 5
+      },
+      {
+        "name": "Azir",
+        "characterId": "TFT16_Azir",
+        "games": 99,
+        "threeStarGames": 25
+      },
+      {
+        "name": "KogMaw",
+        "characterId": "TFT16_KogMaw",
+        "games": 94,
+        "threeStarGames": 1
+      },
+      {
+        "name": "Ornn",
+        "characterId": "TFT16_Ornn",
+        "games": 93,
+        "threeStarGames": 36
+      }
+    ],
+    "topTraits": [
+      {
+        "name": "Juggernaut",
+        "games": 255,
+        "avgPlacement": 4.27
+      },
+      {
+        "name": "Vanguard",
+        "games": 166,
+        "avgPlacement": 4.14
+      },
+      {
+        "name": "Invoker",
+        "games": 149,
+        "avgPlacement": 4.28
+      },
+      {
+        "name": "Defender",
+        "games": 145,
+        "avgPlacement": 4.5
+      },
+      {
+        "name": "Spellweaver",
+        "games": 143,
+        "avgPlacement": 4.03
+      },
+      {
+        "name": "Brawler",
+        "games": 128,
+        "avgPlacement": 4.13
+      },
+      {
+        "name": "Inferno",
+        "games": 127,
+        "avgPlacement": 4.02
+      },
+      {
+        "name": "Executioner",
+        "games": 123,
+        "avgPlacement": 4.18
+      }
+    ],
+    "topComps": [
+      {
+        "traits": [
+          "Adaptor",
+          "Inferno",
+          "Invoker"
+        ],
+        "games": 21,
+        "avgPlacement": 4.86
+      },
+      {
+        "traits": [
+          "Blossom",
+          "Invoker",
+          "Riftbeast"
+        ],
+        "games": 17,
+        "avgPlacement": 3.82
+      },
+      {
+        "traits": [
+          "Executioner",
+          "FloraFatalis",
+          "Summoner"
+        ],
+        "games": 14,
+        "avgPlacement": 5.43
+      },
+      {
+        "traits": [
+          "Brawler",
+          "Invoker",
+          "Riftbeast"
+        ],
+        "games": 14,
+        "avgPlacement": 3.21
+      },
+      {
+        "traits": [
+          "FlexTrait",
+          "ShieldTank",
+          "SummonTrait"
+        ],
+        "games": 13,
+        "avgPlacement": 2.85
+      }
+    ],
+    "topItems": [
+      {
+        "name": "TFT",
+        "count": 1940
+      },
+      {
+        "name": "GargoyleStoneplate",
+        "count": 510
+      },
+      {
+        "name": "SpearOfShojin",
+        "count": 377
+      },
+      {
+        "name": "WarmogsArmor",
+        "count": 295
+      },
+      {
+        "name": "GuinsoosRageblade",
+        "count": 235
+      },
+      {
+        "name": "JeweledGauntlet",
+        "count": 235
+      },
+      {
+        "name": "SpiritVisage",
+        "count": 227
+      },
+      {
+        "name": "InfinityEdge",
+        "count": 227
+      },
+      {
+        "name": "RabadonsDeathcap",
+        "count": 224
+      },
+      {
+        "name": "Item",
+        "count": 198
+      }
+    ],
+    "favouriteLittleLegend": {
+      "contentId": "8a5a8621-64f6-42d4-81a3-dd7b606ed08f",
+      "itemId": 68001,
+      "games": 359
+    },
+    "playstyle": {
+      "avgLevel": 8.33,
+      "avgGoldLeft": 8.53,
+      "rerollRate": 0.18,
+      "fast8Rate": 0.82,
+      "fast9Rate": 0.47
+    },
+    "highlights": {
+      "bestWinStreak": 3,
+      "bestTop4Streak": 13,
+      "longestLosingStreak": 7,
+      "mostThreeStarsInGame": {
+        "matchId": "NA1_5638534355",
+        "count": 8,
+        "units": [
+          "Rakan",
+          "Leona",
+          "Ornn",
+          "Kayle",
+          "Xayah",
+          "Sejuani",
+          "LeBlanc",
+          "Elise"
+        ]
+      },
+      "highCostThreeStars": [
+        {
+          "unit": "Kalista",
+          "cost": 5,
+          "matchId": "NA1_5522969944"
+        },
+        {
+          "unit": "Riven",
+          "cost": 5,
+          "matchId": "NA1_5545048931"
+        },
+        {
+          "unit": "TahmKench",
+          "cost": 5,
+          "matchId": "NA1_5545167040"
+        },
+        {
+          "unit": "Xayah",
+          "cost": 5,
+          "matchId": "NA1_5598607874"
+        },
+        {
+          "unit": "Summon",
+          "cost": 10,
+          "matchId": "NA1_5606107162"
+        },
+        {
+          "unit": "Corki",
+          "cost": 5,
+          "matchId": "NA1_5608753614"
+        },
+        {
+          "unit": "Nidalee",
+          "cost": 4,
+          "matchId": "NA1_5642963735"
+        },
+        {
+          "unit": "Ahri",
+          "cost": 4,
+          "matchId": "NA1_5646768696"
+        },
+        {
+          "unit": "Ahri",
+          "cost": 4,
+          "matchId": "NA1_5657935640"
+        },
+        {
+          "unit": "Leona",
+          "cost": 4,
+          "matchId": "NA1_5698265207"
+        }
+      ]
+    },
+    "monthlyActivity": [
+      {
+        "month": "2026-02",
+        "games": 3,
+        "avgPlacement": 3
+      },
+      {
+        "month": "2026-03",
+        "games": 36,
+        "avgPlacement": 4.53
+      },
+      {
+        "month": "2026-04",
+        "games": 68,
+        "avgPlacement": 4.4
+      },
+      {
+        "month": "2026-06",
+        "games": 4,
+        "avgPlacement": 5.75
+      },
+      {
+        "month": "2026-07",
+        "games": 70,
+        "avgPlacement": 3.94
+      },
+      {
+        "month": "2026-08",
+        "games": 2,
+        "avgPlacement": 6.5
+      },
+      {
+        "month": "2026-09",
+        "games": 146,
+        "avgPlacement": 4.4
+      },
+      {
+        "month": "2026-10",
+        "games": 170,
+        "avgPlacement": 4.29
+      },
+      {
+        "month": "2026-11",
+        "games": 51,
+        "avgPlacement": 4.49
+      },
+      {
+        "month": "2026-12",
+        "games": 118,
+        "avgPlacement": 4.19
+      }
+    ],
+    "busiestDay": {
+      "date": "2026-12-18",
+      "games": 26
+    },
+    "perSet": {
+      "16": {
+        "games": 138,
+        "rankedGames": 67,
+        "avgPlacement": 4.48,
+        "top4Rate": 0.52,
+        "winRate": 0.1,
+        "bestWinStreak": 1,
+        "bestTop4Streak": 7,
+        "earlyAvgPlacement": 4.39,
+        "lateAvgPlacement": 4.56,
+        "monthRange": {
+          "first": "2026-02",
+          "last": "2026-07"
+        },
+        "topUnits": [
+          {
+            "name": "Braum",
+            "characterId": "TFT16_Braum",
+            "games": 29,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Swain",
+            "characterId": "TFT16_Swain",
+            "games": 29,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Seraphine",
+            "characterId": "TFT16_Seraphine",
+            "games": 26,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Vi",
+            "characterId": "TFT16_Vi",
+            "games": 23,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Loris",
+            "characterId": "TFT16_Loris",
+            "games": 23,
+            "threeStarGames": 3
+          },
+          {
+            "name": "Shyvana",
+            "characterId": "TFT16_Shyvana",
+            "games": 21,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Taric",
+            "characterId": "TFT16_Taric",
+            "games": 21,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Lissandra",
+            "characterId": "TFT16_Lissandra",
+            "games": 20,
+            "threeStarGames": 0
+          }
+        ],
+        "allModeTopUnits": [
+          {
+            "name": "Swain",
+            "characterId": "TFT16_Swain",
+            "games": 66,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Braum",
+            "characterId": "TFT16_Braum",
+            "games": 57,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Shyvana",
+            "characterId": "TFT16_Shyvana",
+            "games": 49,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Taric",
+            "characterId": "TFT16_Taric",
+            "games": 48,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Seraphine",
+            "characterId": "TFT16_Seraphine",
+            "games": 44,
+            "threeStarGames": 0
+          }
+        ],
+        "topComps": [
+          {
+            "traits": [
+              "Defender",
+              "Magus",
+              "Targon"
+            ],
+            "games": 5,
+            "avgPlacement": 4.4
+          },
+          {
+            "traits": [
+              "Defender",
+              "Freljord",
+              "Zaun"
+            ],
+            "games": 5,
+            "avgPlacement": 4
+          },
+          {
+            "traits": [
+              "Defender",
+              "Juggernaut",
+              "Targon"
+            ],
+            "games": 4,
+            "avgPlacement": 3.25
+          }
+        ],
+        "mostThreeStarsInGame": {
+          "count": 3,
+          "units": [
+            "Sejuani",
+            "Jinx",
+            "Loris"
+          ]
+        }
+      },
+      "17": {
+        "games": 230,
+        "rankedGames": 116,
+        "avgPlacement": 4.16,
+        "top4Rate": 0.54,
+        "winRate": 0.2,
+        "bestWinStreak": 2,
+        "bestTop4Streak": 12,
+        "earlyAvgPlacement": 4.38,
+        "lateAvgPlacement": 3.95,
+        "monthRange": {
+          "first": "2026-04",
+          "last": "2026-08"
+        },
+        "topUnits": [
+          {
+            "name": "Nunu",
+            "characterId": "TFT17_Nunu",
+            "games": 57,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Blitzcrank",
+            "characterId": "TFT17_Blitzcrank",
+            "games": 53,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Mordekaiser",
+            "characterId": "TFT17_Mordekaiser",
+            "games": 39,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Vex",
+            "characterId": "TFT17_Vex",
+            "games": 33,
+            "threeStarGames": 0
+          },
+          {
+            "name": "TahmKench",
+            "characterId": "TFT17_TahmKench",
+            "games": 32,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Ornn",
+            "characterId": "TFT17_Ornn",
+            "games": 31,
+            "threeStarGames": 12
+          },
+          {
+            "name": "Illaoi",
+            "characterId": "TFT17_Illaoi",
+            "games": 30,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Karma",
+            "characterId": "TFT17_Karma",
+            "games": 30,
+            "threeStarGames": 0
+          }
+        ],
+        "allModeTopUnits": [
+          {
+            "name": "Nunu",
+            "characterId": "TFT17_Nunu",
+            "games": 92,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Blitzcrank",
+            "characterId": "TFT17_Blitzcrank",
+            "games": 90,
+            "threeStarGames": 0
+          },
+          {
+            "name": "IvernMinion",
+            "characterId": "TFT17_IvernMinion",
+            "games": 68,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Mordekaiser",
+            "characterId": "TFT17_Mordekaiser",
+            "games": 68,
+            "threeStarGames": 2
+          },
+          {
+            "name": "Bard",
+            "characterId": "TFT17_Bard",
+            "games": 61,
+            "threeStarGames": 0
+          }
+        ],
+        "topComps": [
+          {
+            "traits": [
+              "FlexTrait",
+              "ShieldTank",
+              "SummonTrait"
+            ],
+            "games": 13,
+            "avgPlacement": 2.85
+          },
+          {
+            "traits": [
+              "RangedTrait",
+              "ResistTank",
+              "SpaceGroove"
+            ],
+            "games": 12,
+            "avgPlacement": 3.17
+          },
+          {
+            "traits": [
+              "ASTrait",
+              "DRX",
+              "MeleeTrait"
+            ],
+            "games": 7,
+            "avgPlacement": 4.57
+          }
+        ],
+        "mostThreeStarsInGame": {
+          "count": 5,
+          "units": [
+            "Jax",
+            "Milio",
+            "Maokai",
+            "Lulu",
+            "Xayah"
+          ]
+        }
+      },
+      "18": {
+        "games": 414,
+        "rankedGames": 367,
+        "avgPlacement": 4.36,
+        "top4Rate": 0.54,
+        "winRate": 0.1,
+        "bestWinStreak": 2,
+        "bestTop4Streak": 8,
+        "earlyAvgPlacement": 4.42,
+        "lateAvgPlacement": 4.31,
+        "monthRange": {
+          "first": "2026-09",
+          "last": "2026-11"
+        },
+        "topUnits": [
+          {
+            "name": "Sentinel",
+            "characterId": "DA_Sentinel18",
+            "games": 153,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Amumu",
+            "characterId": "DA_Amumu18",
+            "games": 138,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Fiddlesticks",
+            "characterId": "DA_Fiddlesticks18",
+            "games": 100,
+            "threeStarGames": 13
+          },
+          {
+            "name": "Diana",
+            "characterId": "DA_18_Diana",
+            "games": 89,
+            "threeStarGames": 4
+          },
+          {
+            "name": "Taric",
+            "characterId": "DA_Taric18",
+            "games": 89,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Soraka",
+            "characterId": "DA_18_Soraka",
+            "games": 87,
+            "threeStarGames": 0
+          },
+          {
+            "name": "KogMaw",
+            "characterId": "DA_KogMaw18_AD",
+            "games": 86,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Zyra",
+            "characterId": "DA_18_Zyra",
+            "games": 86,
+            "threeStarGames": 0
+          }
+        ],
+        "allModeTopUnits": [
+          {
+            "name": "Sentinel",
+            "characterId": "DA_Sentinel18",
+            "games": 173,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Amumu",
+            "characterId": "DA_Amumu18",
+            "games": 164,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Taric",
+            "characterId": "DA_Taric18",
+            "games": 115,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Fiddlesticks",
+            "characterId": "DA_Fiddlesticks18",
+            "games": 113,
+            "threeStarGames": 14
+          },
+          {
+            "name": "Diana",
+            "characterId": "DA_18_Diana",
+            "games": 101,
+            "threeStarGames": 4
+          }
+        ],
+        "topComps": [
+          {
+            "traits": [
+              "Adaptor",
+              "Inferno",
+              "Invoker"
+            ],
+            "games": 21,
+            "avgPlacement": 4.86
+          },
+          {
+            "traits": [
+              "Blossom",
+              "Invoker",
+              "Riftbeast"
+            ],
+            "games": 17,
+            "avgPlacement": 3.82
+          },
+          {
+            "traits": [
+              "Executioner",
+              "FloraFatalis",
+              "Summoner"
+            ],
+            "games": 14,
+            "avgPlacement": 5.43
+          }
+        ],
+        "mostThreeStarsInGame": {
+          "count": 8,
+          "units": [
+            "Rakan",
+            "Leona",
+            "Ornn",
+            "Kayle",
+            "Xayah",
+            "Sejuani",
+            "LeBlanc",
+            "Elise"
+          ]
+        }
+      },
+      "19": {
+        "games": 146,
+        "rankedGames": 118,
+        "avgPlacement": 4.19,
+        "top4Rate": 0.57,
+        "winRate": 0.22,
+        "bestWinStreak": 3,
+        "bestTop4Streak": 13,
+        "earlyAvgPlacement": 3.61,
+        "lateAvgPlacement": 4.76,
+        "monthRange": {
+          "first": "2026-12",
+          "last": "2026-12"
+        },
+        "topUnits": [
+          {
+            "name": "Galio",
+            "characterId": "DA_Galio19",
+            "games": 49,
+            "threeStarGames": 0
+          },
+          {
+            "name": "KSante",
+            "characterId": "DA_KSante19",
+            "games": 44,
+            "threeStarGames": 2
+          },
+          {
+            "name": "Swain",
+            "characterId": "DA_Swain19",
+            "games": 42,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Bard",
+            "characterId": "DA_Bard19",
+            "games": 38,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Leona",
+            "characterId": "DA_Leona19",
+            "games": 38,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Nasus",
+            "characterId": "DA_Nasus19",
+            "games": 32,
+            "threeStarGames": 9
+          },
+          {
+            "name": "Zeri",
+            "characterId": "DA_Zeri19",
+            "games": 31,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Rell",
+            "characterId": "DA_Rell19",
+            "games": 29,
+            "threeStarGames": 0
+          }
+        ],
+        "allModeTopUnits": [
+          {
+            "name": "Galio",
+            "characterId": "DA_Galio19",
+            "games": 60,
+            "threeStarGames": 1
+          },
+          {
+            "name": "KSante",
+            "characterId": "DA_KSante19",
+            "games": 57,
+            "threeStarGames": 2
+          },
+          {
+            "name": "Swain",
+            "characterId": "DA_Swain19",
+            "games": 53,
+            "threeStarGames": 1
+          },
+          {
+            "name": "Bard",
+            "characterId": "DA_Bard19",
+            "games": 49,
+            "threeStarGames": 0
+          },
+          {
+            "name": "Leona",
+            "characterId": "DA_Leona19",
+            "games": 49,
+            "threeStarGames": 1
+          }
+        ],
+        "topComps": [
+          {
+            "traits": [
+              "Arcanist",
+              "Bodyguard",
+              "Jazz"
+            ],
+            "games": 12,
+            "avgPlacement": 1.67
+          },
+          {
+            "traits": [
+              "Bodyguard",
+              "KDA",
+              "Seraphine"
+            ],
+            "games": 7,
+            "avgPlacement": 6.14
+          },
+          {
+            "traits": [
+              "Arcanist",
+              "DemonVision",
+              "Renegade"
+            ],
+            "games": 6,
+            "avgPlacement": 5.33
+          }
+        ],
+        "mostThreeStarsInGame": {
+          "count": 5,
+          "units": [
+            "Qiyana",
+            "Evelynn",
+            "Gragas",
+            "Ekko",
+            "KSante"
+          ]
+        }
+      }
+    }
+  }
+}

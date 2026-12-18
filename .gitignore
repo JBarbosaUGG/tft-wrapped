@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment — NEVER commit secrets
+.env.local
+.env*.local
+
+# Build output
+.next/
+out/
+
+# Raw match data — large and reproducible by running the fetch script
+data/raw/**
+!data/raw/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Claude Code local settings
+.claude/
+
+# Source background images (served copies live in public/assets/)
+/assets/
