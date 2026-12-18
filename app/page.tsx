@@ -72,7 +72,7 @@ export default function Home() {
       } else if (data.type === 'done' && data.slug) {
         sse.close()
         setStatus('done')
-        router.push(`/wrapped/${data.slug}`)
+        router.push(`/${data.slug}`)
       } else if (data.type === 'error') {
         sse.close()
         setStatus('error')
